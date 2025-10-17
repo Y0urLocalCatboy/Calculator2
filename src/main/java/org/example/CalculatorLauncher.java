@@ -15,6 +15,9 @@ public class CalculatorLauncher {
         return a * b;
     }
     public static float division(int a, int b) {
+        if (b == 0) {
+            throw new IllegalArgumentException("Division by zero is not allowed.");
+        }
         return (float) a / b;
     }
 }
